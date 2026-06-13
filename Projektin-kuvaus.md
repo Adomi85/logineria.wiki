@@ -9,8 +9,8 @@ Sovellus julkaistaan avoimeksi MIT lisenssillä, lisenssi ja siihen liittyvä te
 Toiminnalliset vaatimukset
 
 * Sovelluksessa tulee olla piirtoalue johon voidaan piirtää kaavio
-* Kaavion elementtejä ovat: Input/Output, logiikkapiirit, johdotukset
-* Sovelluksessa kaavioita voidaan muokata lisäämällä tai poistamalla kaavion elementtejä
+* Kaavion objekteja ovat: Input/Output, logiikkaportit, johdotukset
+* Sovelluksessa kaavioita voidaan muokata lisäämällä tai poistamalla kaavion objekteja
 * Sovelluksessa tulee voida simuloida kaavion avulla piirien toimintaa ja tuottaa visuaalisesti havainnoitava tulos käyttäjälle
 * Sovelluksessa tulee olla toiminnot kaavioiden tallentamiselle ja tallennettujen töiden avaamiseen
 
@@ -26,10 +26,10 @@ Ei toiminnalliset vaatimukset
 Tietomallit
 
 * Sovelluksessa käytetään json objekteja tiedon esittämiseen ja tallentamiseen:
-* Logiikkapiiri elementti { id, nimi, x, y, input, output }
-* Input elementti { id, nimi, x, y, input }
-* Output elementti { id, nimi, x, y, output }
-* Johto elementti { id, nimi, x, y, input, output }
+* Logiikkaportti objekti { id, nimi, x, y, input, output }
+* Input objekti { id, nimi, x, y, input }
+* Output objekti { id, nimi, x, y, output }
+* Johto objekti { id, nimi, x, y, input, output }
 * Kaavio { id, nimi, [ objekti taulukko ] }
 
 Alustavasti sovellukselle ei luoda käyttäjätilejä tai ole suunniteltu backend API rakennetta.
