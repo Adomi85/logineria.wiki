@@ -32,5 +32,5 @@ Tietomallit
 * Johto elementti { id, nimi, x, y, input, output }
 * Kaavio { id, nimi, [ objekti taulukko ] }
 
-Alustavasti sovellukselle ei luoda käyttäjätilejä.
+Alustavasti sovellukselle ei luoda käyttäjätilejä tai ole suunniteltu backend API rakennetta.
 
