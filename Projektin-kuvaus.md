@@ -30,7 +30,7 @@ Tietomallit
 * Input elementti { id, nimi, x, y, input }
 * Output elementti { id, nimi, x, y, output }
 * Johto elementti { id, nimi, x, y, input, output }
-* Kaavio { id, nimi, [ elementti taulukko ] }
+* Kaavio { id, nimi, [ objekti taulukko ] }
 
 Alustavasti sovellukselle ei luoda käyttäjätilejä.
 
