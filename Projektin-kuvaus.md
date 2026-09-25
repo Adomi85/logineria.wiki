@@ -8,19 +8,19 @@ Sovellus julkaistaan avoimeksi MIT lisenssillä, lisenssi ja siihen liittyvä te
 
 Toiminnalliset vaatimukset
 
-* Sovelluksessa tulee olla piirtoalue johon voidaan piirtää kaavio
-* Kaavion objekteja ovat: Input/Output, logiikkaportit, johdotukset
-* Sovelluksessa kaavioita voidaan muokata lisäämällä tai poistamalla kaavion objekteja
-* Sovelluksessa tulee voida simuloida kaavion avulla piirien toimintaa ja tuottaa visuaalisesti havainnoitava tulos käyttäjälle
-* Sovelluksessa tulee olla toiminnot kaavioiden tallentamiselle ja tallennettujen töiden avaamiseen
+* Sovelluksessa tulee olla piirtoalue johon voidaan piirtää kaavio.
+* Kaavion objekteja ovat: Input/Output, logiikkaportit, johdotukset.
+* Sovelluksessa kaavioita voidaan muokata lisäämällä tai poistamalla kaavion objekteja.
+* Sovelluksessa tulee voida simuloida logiikkaporttien ja piirien toimintaa, sekä tuottaa visuaalisesti havainnoitava tulos käyttäjälle.
+* Sovelluksessa tulee olla toiminnot kaavioiden tallentamiselle ja tallennettujen töiden avaamiseen.
 
 
 Ei toiminnalliset vaatimukset
 
-* Sovelluksen tulee välttää pitkät latausajat, hyvän käyttökokemuksen takaamiseksi
-* Sovelluksen tulee olla käytettävissä alustasta riippumatta
-* Käyttöliittymän tulee olla intuitiivinen ja helppokäyttöinen
-* Sovelluksen tulee olla vikasietoinen ja käsitellä virhetilat
+* Sovelluksen tulee välttää pitkät latausajat, hyvän käyttökokemuksen takaamiseksi.
+* Sovelluksen tulee olla käytettävissä alustasta riippumatta.
+* Käyttöliittymän tulee olla intuitiivinen ja helppokäyttöinen.
+* Sovelluksen tulee olla vikasietoinen ja käsitellä virhetilat.
 
 
 Tietomallit
@@ -32,5 +32,5 @@ Tietomallit
 * Johto objekti { id, nimi, x, y, input, output }
 * Kaavio { id, nimi, [ objekti taulukko ] }
 
-Alustavasti sovellukselle ei luoda käyttäjätilejä tai ole suunniteltu backend API rakennetta.
+Alustavan sopimuksen mukaan sovellukselle ei luoda käyttäjätilejä tai ole tarkoitus suunnitella API backend rajapintaa.
 
