@@ -1,9 +1,9 @@
 ## Logineria sovellus dokumentaatio
 
-### Kuvaus:
+### Kuvaus
 Logineria on JavaScript -pohjainen React sovellus, jolla voidaan simuloida logiikkaporttien ja niistä rakennettavien piirien toimintaa. Projektin aloituspohja on luotu käyttämällä [Viteä](https://vite.dev/).
 
-### Pakettiriippuvuudet:
+### Pakettiriippuvuudet
 * [html2canvas](https://html2canvas.hertzen.com/)
 * [konva](https://konvajs.org/)
 * [use-image](https://www.npmjs.com/package/use-image)
